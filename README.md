@@ -1,6 +1,5 @@
 ## GIS NDVI Analysis
-This project demonstrates a simple NDVI (Normalized Difference Vegetation Index) analysis using Jupyter Notebook.
-We calculate and visualize NDVI from small simulated Red and NIR band data arrays.
+This project presents a simple NDVI (Normalized Difference Vegetation Index) analysis, developed using Jupyter Notebook. I calculated and visualized NDVI from small simulated Red and NIR band data arrays using Python.
 
 ## About the Data
 The file `data/simulated_data.npy` contains a dictionary with two keys:
